@@ -1,0 +1,81 @@
+{
+  "name": "SYNTHETIC_CONFIRMATION_SOFTWARE_CHECK",
+  "prior_stage2_dir": null,
+  "prior_pilot_dir": null,
+  "prior_results_dir": null,
+  "train_data_dir": "data/synthetic_training",
+  "prior_test_search_dirs": [],
+  "test_data_dir": "data/synthetic_confirmation",
+  "work_dir": "results/synthetic_confirmation",
+  "training_cache_dir": "results/synthetic_training_cache",
+  "test_cache_dir": "results/synthetic_test_cache",
+  "reuse_prior_caches": true,
+  "training_subjects": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "test_subjects": [
+    5,
+    6
+  ],
+  "sessions": [
+    1
+  ],
+  "paradigms": [
+    "MI",
+    "SSVEP",
+    "ERP"
+  ],
+  "configurations": [
+    "reference",
+    "fp04_fs125",
+    "fp08_fs125",
+    "fp08_fs250",
+    "q04_fs125_b16",
+    "q08_fs125_b08",
+    "q08_fs125_b16",
+    "q08_fs250_b08"
+  ],
+  "calibration_arms": [
+    "logistic_oof",
+    "temperature_oof",
+    "prior_mix10",
+    "uncalibrated_softmax"
+  ],
+  "primary_calibration": "logistic_oof",
+  "event_index_base": "matlab",
+  "inner_splits": 2,
+  "analysis_fs": 250,
+  "seed": 20261103,
+  "n_jobs": 1,
+  "threads_per_worker": 2,
+  "training_storage": "memory",
+  "progress_seconds": 15,
+  "bootstrap_resamples": 500,
+  "signflip_resamples": 1000,
+  "alpha": 0.05,
+  "primary_tests": [
+    {
+      "name": "SSVEP_precision_at_8k",
+      "paradigm": "SSVEP",
+      "first": "q04_fs125_b16",
+      "second": "q08_fs125_b08",
+      "alternative": "greater"
+    },
+    {
+      "name": "P300_channels_at_8k",
+      "paradigm": "ERP",
+      "first": "q08_fs125_b08",
+      "second": "q04_fs125_b16",
+      "alternative": "greater"
+    }
+  ],
+  "cohort_statement": "Generated signals only; not confirmation EEG findings.",
+  "allow_synthetic": true,
+  "keep_streams": false,
+  "keep_test_caches": false,
+  "download_probe_workers": 4,
+  "workspace_reserve_gib": 30
+}

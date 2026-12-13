@@ -1,0 +1,67 @@
+{
+  "scope": "Generated-data equivalence with original-pilot logistic arm. Identical cohort/signal generator and seeds; no real EEG performance claim.",
+  "comparisons": [
+    {
+      "paradigm": "MI",
+      "configuration": "reference",
+      "max_probability_difference": 0.0
+    },
+    {
+      "paradigm": "MI",
+      "configuration": "q16_fs125_b08",
+      "max_probability_difference": 0.0
+    },
+    {
+      "paradigm": "MI",
+      "configuration": "q08_fs250_b08",
+      "max_probability_difference": 0.0
+    },
+    {
+      "paradigm": "MI",
+      "configuration": "q04_fs250_b16",
+      "max_probability_difference": 0.0
+    },
+    {
+      "paradigm": "SSVEP",
+      "configuration": "reference",
+      "max_probability_difference": 0.0
+    },
+    {
+      "paradigm": "SSVEP",
+      "configuration": "q16_fs125_b08",
+      "max_probability_difference": 0.0
+    },
+    {
+      "paradigm": "SSVEP",
+      "configuration": "q08_fs250_b08",
+      "max_probability_difference": 0.0
+    },
+    {
+      "paradigm": "SSVEP",
+      "configuration": "q04_fs250_b16",
+      "max_probability_difference": 0.0
+    },
+    {
+      "paradigm": "ERP",
+      "configuration": "reference",
+      "max_probability_difference": 0.0
+    },
+    {
+      "paradigm": "ERP",
+      "configuration": "q16_fs125_b08",
+      "max_probability_difference": 0.0
+    },
+    {
+      "paradigm": "ERP",
+      "configuration": "q08_fs250_b08",
+      "max_probability_difference": 0.0
+    },
+    {
+      "paradigm": "ERP",
+      "configuration": "q04_fs250_b16",
+      "max_probability_difference": 0.0
+    }
+  ],
+  "all_pass": true,
+  "stage2_run_hash": "aeb259827f00dba8c5e168325d2fd546ed5d0b29b885771cbdf6af9c907028f2"
+}

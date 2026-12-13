@@ -1,0 +1,14 @@
+{
+  "scope": "One original OpenBMI ERP recording: subject 1, session 1. Integration check of source and reference-epoch reuse, not a full real-data decoder evaluation.",
+  "cache_reuse_audit": {
+    "prior_sources": 1,
+    "stage2_sources": 0,
+    "new_sources": 0,
+    "prior_reference_epochs": 1,
+    "stage2_reference_epochs": 0,
+    "new_reference_epochs": 0
+  },
+  "old_cache_file_count": 15,
+  "old_cache_file_sizes_and_mtimes_preserved": true,
+  "all_pass": true
+}

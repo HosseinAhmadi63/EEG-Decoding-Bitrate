@@ -1,0 +1,6 @@
+# Plotting and numeric versions used in the frozen confirmation environment.
+matplotlib==3.10.1
+mne==1.9.0
+numpy==2.2.6
+pandas==2.2.3
+scipy==1.15.3

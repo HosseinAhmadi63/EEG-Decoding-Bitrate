@@ -1,0 +1,19 @@
+# First REAL-data pipeline check: 4 people, one day, leave-one-subject-out.
+# This is diagnostic only; the main pilot uses pilot.yaml.
+name: openbmi_quick_real
+data_dir: data/openbmi
+work_dir: results/quick_real
+subjects: [1, 2, 3, 4]
+sessions: [1]
+paradigms: [MI, SSVEP, ERP]
+event_index_base: matlab
+outer_cv: loso
+inner_splits: 2
+analysis_fs: 250
+seed: 20261103
+n_jobs: 1
+threads_per_worker: 2
+bootstrap_resamples: 500
+keep_streams: false
+allow_synthetic: false
+configurations: [reference, spatial_16ch_125hz_8bit, temporal_8ch_250hz_8bit, precision_4ch_250hz_16bit]

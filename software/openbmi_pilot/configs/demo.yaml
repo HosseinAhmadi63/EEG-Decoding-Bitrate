@@ -1,0 +1,18 @@
+# Generated signals only. This cannot produce scientific EEG results.
+name: SYNTHETIC_SOFTWARE_CHECK
+data_dir: data/synthetic_demo
+work_dir: results/synthetic_demo
+subjects: [1, 2, 3, 4]
+sessions: [1]
+paradigms: [MI, SSVEP, ERP]
+event_index_base: matlab
+outer_cv: loso
+inner_splits: 2
+analysis_fs: 250
+seed: 20261103
+n_jobs: 1
+threads_per_worker: 1
+bootstrap_resamples: 100
+keep_streams: false
+allow_synthetic: true
+configurations: [reference, spatial_16ch_125hz_8bit, temporal_8ch_250hz_8bit, precision_4ch_250hz_16bit]

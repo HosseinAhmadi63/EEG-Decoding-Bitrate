@@ -1,0 +1,90 @@
+OPENBMI TOPOGRAPHY - START HERE
+
+This descriptive follow-up uses the existing OpenBMI confirmation recordings
+and frozen codec settings for participants 11-54, both sessions, and all three
+tasks. It computes electrode-level summaries for the native / allocation A /
+allocation B main figure and the full eight-condition supplement.
+
+1. FULLY EXTRACT THE ZIP
+
+   Put the new folder beside the completed confirmation folder, for example:
+
+   Desktop\
+     openbmi_pilot\
+     openbmi_stage2\
+     openbmi_confirmation\
+     openbmi_topography\
+
+   Keep the existing folders and the Python environment they use. Open the
+   extracted openbmi_topography folder before running any batch file. This
+   package reads the existing data and writes its own results and temporary
+   files. It needs no new downloads, software installation, or model fitting.
+
+2. RUN THE THREE NUMBERED BATCH FILES
+
+   01_CHECK_SETUP.bat
+     Checks the recorded Python interpreter, the completed confirmation
+     results, the frozen codec inputs, and access to the existing recordings.
+     Read any error before continuing. When this step says COMPLETE, run 02.
+
+   02_RUN_TOPOGRAPHY.bat
+     Replays the frozen codec and receiver preprocessing across 44 people,
+     two sessions, three tasks, and eight representations. That is 2,112
+     recording-by-representation combinations. The console shows progress.
+     Keep the PC awake. Processing time depends on disk and CPU speed.
+     Progress counts completed recordings (264 total), each with eight
+     verified stream replays. Open results\topography\diagnostic_report.html
+     after the run to preview both grids.
+     This launcher uses two CPU workers by default.
+
+   03_PACKAGE_RESULTS.bat
+     Bundles the completed electrode summaries and diagnostic outputs. Run
+     it once step 02 says COMPLETE. It reads the saved topography results.
+
+3. LOCATE THE RESULTS ARCHIVE
+
+   The archive is saved relative to the topography directory:
+
+     results\topography\bring_back_topography_results.zip
+
+   The archive includes diagnostic_report.html, the 3 x 3 and 3 x 8 figures
+   in PDF and PNG, electrode tables, and the replay audit. The archive excludes the original EEG
+   and the earlier confirmation outputs.
+
+CUSTOM CONFIRMATION DIRECTORY
+
+   Open Command Prompt in the extracted topography folder. Set the location
+   and run the numbered steps in that same window, one at a time:
+
+     set "OPENBMI_CONFIRMATION_DIR=D:\My EEG Projects\openbmi_confirmation"
+     01_CHECK_SETUP.bat
+
+   Replace the example path with the path to the completed confirmation
+   folder, which contains _python_path.txt and the existing results.
+   Once step 01 says COMPLETE, run 02_RUN_TOPOGRAPHY.bat in the same window.
+   After step 02 finishes, run 03_PACKAGE_RESULTS.bat there as well.
+
+DISK SPACE AND MEMORY
+
+   Keep at least 8 GiB free on the topography output drive for the default
+   two workers. The setup check reserves 4 GiB of temporary headroom per
+   worker. Use 32 GB of RAM for two workers or one worker on systems
+   with around 16 GB of RAM. The analysis uses the CPU.
+
+RECOVERY
+
+   An interrupted run can resume from its saved topography checkpoints.
+   After it has stopped, rerun 02_RUN_TOPOGRAPHY.bat in the same folder.
+   Keep its results directory. Run one copy of step 02 at a time.
+
+   If RAM is limited, open Command Prompt in the topography folder and run:
+
+     02_RUN_TOPOGRAPHY.bat 1
+
+   If the interpreter cannot be found, check _python_path.txt in the
+   confirmation folder. Its first line should point to the existing
+   python.exe that ran confirmation. Restore that environment or correct
+   the recorded path to that same environment, then rerun step 01.
+   If a recording or frozen result cannot be found, restore its existing
+   path and rerun the failed step. For persistent errors, retain the error
+   message and last progress line.

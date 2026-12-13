@@ -1,0 +1,100 @@
+OPENBMI CONFIRMATION - START HERE
+
+This package confirms a small frozen panel on participants 11-54. It trains
+only on the existing participants 1-10, reuses the development Python environment, and
+downloads only missing additional files for the untouched cohort.
+
+1. EXTRACT AS A SEPARATE FOLDER
+
+   Example workspace layout:
+
+   Desktop\
+     openbmi_pilot\         keep intact: original environment, data and results
+     openbmi_stage2\        keep intact: completed development experiment
+     openbmi_confirmation\  this extracted package
+
+   Fully extract the ZIP before running its files. Keep the existing folders.
+   You may instead put the confirmation folder on a drive with more free space;
+   step 01 will let you select the existing stage-2 folder explicitly.
+
+2. RUN THE NUMBERED FILES IN ORDER
+
+   01_CONNECT_EXISTING_SETUP.bat
+     Finds the old stage-2 folder and its existing Python interpreter. Select
+     that folder when prompted if it has a different location. No packages
+     are installed and the earlier environments/results are not changed.
+
+   02_CHECK_SOFTWARE.bat
+     Runs software tests and a clearly labelled generated-signal exercise.
+     This step does not inspect the untouched EEG participants.
+
+   03_PLAN_AND_FREEZE.bat
+     Checks the existing training data, probes additional-file sizes, checks
+     space, and freezes the cohort, representations and analysis contract.
+     The 44 confirmation people must not already have informed the choices.
+     This step downloads no EEG recordings and reads no new test labels.
+
+   04_FIT_FROZEN_MODELS.bat
+     Fits the 24 task/representation models and their training-only
+     calibration using participants 1-10, both sessions. No confirmation
+     participant is used to fit any model, range or probability mapping.
+
+   05_DOWNLOAD_ADDITIONAL_DATA.bat
+     Downloads only missing additional files for participants 11-54, both
+     sessions and MI/SSVEP/ERP: 264 files before valid local reuse. Complete
+     verified files are skipped; partial transfers can resume. Large files
+     and network interruptions can make this the longest step.
+
+   06_RUN_CONFIRMATION.bat
+     Applies the frozen models to all 44 new people. It does not refit using
+     their data. There are 1,056 participant/condition evaluations across
+     132 participant/task groups. A stopped run can resume its checkpoints.
+
+   07_PACKAGE_RESULTS.bat
+     Refreshes the diagnostic report and makes the results archive.
+
+3. CHECK COMPLETION AND LOCATE THE RESULTS
+
+   Full confirmation requires 1,056/1,056 participant/condition evaluations
+   and 132/132 participant/task groups. A report and ZIP can also be created
+   after failure, so the existence of a ZIP alone does not mean completion.
+
+   Results archive:
+     results\confirmation\bring_back_confirmation_results.zip
+
+   Main report:
+     results\confirmation\diagnostic_report.html
+
+   Before full completion, reports show progress and failures while aggregate
+   confirmation outcomes remain withheld. Keep the frozen analysis unchanged.
+
+RAM, DISK AND CPU
+
+   The 264 official file headers total 182,162,776,295 bytes: 182.16 GB in
+   decimal units, or 169.65 GiB. Valid local reuse reduces the missing total.
+   Step 03 probes the current missing-byte total. With all files still needed,
+   keep about 200 GiB free: 169.65 GiB for originals plus 30 GiB of working
+   headroom. More may be needed if original training caches must be rebuilt.
+
+   Test caches are bounded to active work instead of retaining a full second
+   copy of the 44-person cohort. Downloaded originals remain available for
+   restart. Existing compatible recordings found through the prior setup are
+   reused read-only rather than downloaded again.
+
+   Default: two CPU workers, two numerical-library threads per worker, with
+   at least 32 GB RAM recommended. The GPU is not used. For lower peak memory,
+   use RUN_CONFIRMATION_ONE_WORKER.bat for step 06.
+
+RECOVERY
+
+   Keep data, fitted models and results if any command fails. Read the error
+   and rerun the same launcher after resolving it. Do not delete checkpoints,
+   change the frozen configuration, or run two copies at once.
+
+   An interrupted download resumes with step 05. An interrupted fit resumes
+   with step 04. An interrupted evaluation resumes with step 06.
+
+   After a command has stopped, use 08_REFRESH_REPORT.bat for current progress,
+   then step 07 if a partial diagnostic bundle is needed. While a run is active,
+   use its console progress; another confirmation command will be blocked by
+   the process lock. See README.md for the full frozen scientific design.

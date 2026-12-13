@@ -1,0 +1,22 @@
+# All relative paths resolve against the package directory (not the current shell).
+name: openbmi_pilot_10subjects
+data_dir: data/openbmi
+work_dir: results/pilot
+subjects: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+sessions: [1, 2]
+paradigms: [MI, SSVEP, ERP]
+event_index_base: matlab
+outer_cv: loso
+inner_splits: 3
+analysis_fs: 250
+seed: 20261103
+n_jobs: 2
+threads_per_worker: 2
+bootstrap_resamples: 2000
+keep_streams: false
+allow_synthetic: false
+configurations:
+  - reference
+  - spatial_16ch_125hz_8bit
+  - temporal_8ch_250hz_8bit
+  - precision_4ch_250hz_16bit

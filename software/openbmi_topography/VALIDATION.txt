@@ -1,0 +1,19 @@
+Validation of the Windows release
+
+The original completed confirmation archive was checked against the replay
+preflight. This covered 264 source catalogue entries, 24 frozen quantizer
+files, 1,056 condition markers, and their original ledger and epoch hashes.
+A modified audit was rejected. The runtime pin remains enforced in the
+release. For the archive audit only, the Mac test harness supplied the saved
+Windows runtime signature because the local Python patch version differs.
+
+Seven analytical feature tests passed. The frozen loader, codec and receiver
+were also exercised with generated MATLAB fixtures for all three paradigms
+and eight conditions. A two-worker spawn run, checkpoint reuse, full-size
+table aggregation, both figure grids, and the final results archive passed. The
+two layouts were visually inspected with test values. Generated data were
+used only for software checks and are excluded from this release.
+
+This software verification reviewed the numbered Windows launchers statically
+and used generated recordings for execution checks. Step 01 validates the
+recorded interpreter and replay inputs.

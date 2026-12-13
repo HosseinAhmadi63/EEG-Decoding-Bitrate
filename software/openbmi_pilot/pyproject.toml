@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openbmi-pilot"
+version = "1.0.0"
+description = "Reproducible subject-held-out OpenBMI resource-allocation pilot"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+  "numpy==2.2.6", "scipy==1.15.3", "scikit-learn==1.6.1",
+  "mne==1.9.0", "pandas==2.2.3", "matplotlib==3.10.1",
+  "joblib==1.4.2", "threadpoolctl==3.6.0", "requests==2.32.3",
+  "PyYAML==6.0.2"
+]
+
+[project.scripts]
+openbmi-pilot = "openbmi_pilot.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["openbmi_pilot*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

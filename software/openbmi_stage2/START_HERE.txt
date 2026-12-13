@@ -1,0 +1,78 @@
+OPENBMI STAGE 2 — START HERE
+
+This package reuses the pilot recordings and Python environment. It writes
+its outputs to the stage-2 directory.
+
+1. EXTRACT NEXT TO THE ORIGINAL FOLDER
+
+   Example workspace layout:
+
+   Desktop\
+     openbmi_pilot\       original package, .venv, data, and first results
+     openbmi_stage2\      this extracted package
+
+   Fully extract the ZIP before running its files. Keep the original folder.
+
+2. DOUBLE-CLICK THESE FILES IN ORDER
+
+   01_CONNECT_EXISTING_PILOT.bat
+     Finds the original Python environment and records the existing data paths.
+     If the original folder has a different name/location, paste its folder
+     path when asked. No Python packages are installed or changed.
+
+   02_CHECK_SOFTWARE.bat
+     Runs software tests and a small generated-signal exercise. Generated
+     signals are clearly labelled and cannot become real EEG results.
+
+   03_CHECK_EXISTING_DATA.bat
+     Checks recording paths, then validates source/reference-epoch caches and
+     prints reuse counts. If a cache is absent/incompatible, it is built from
+     the existing recordings, which takes longer. No recording is downloaded.
+
+   04_RUN_REAL_CHECK.bat
+     Checks participant 1 against training participants 2–4, using day 1,
+     all three tasks, and four conditions. Inspect:
+       results\real_check\diagnostic_report.html
+
+   05_RUN_FULL_EXPERIMENT.bat
+     Runs all 10 participants, both days, all three tasks, and 19 conditions.
+     Default: two CPU workers. Runtime varies with CPU, storage, and cache reuse.
+
+   06_PACKAGE_RESULTS.bat
+     Refreshes the full diagnostic report and packages the current results.
+
+3. RESULTS ARCHIVE
+
+   results\experiment2\bring_back_results.zip
+
+   It contains the report, tables, predictions, audits, methods, and logs.
+   Original EEG recordings, caches, and large model files are excluded.
+
+IF A RUN IS INTERRUPTED
+
+   Run the same launcher again. Completed conditions are resumed after their
+   inputs and settings are checked. To see partial results after stopping,
+   run 07_REFRESH_REPORT.bat, then 06_PACKAGE_RESULTS.bat.
+
+RAM AND DISK
+
+   The default two workers are intended for at least 32 GB RAM. For a smaller
+   memory footprint, open a Command Prompt in this folder and run:
+
+     set "PYTHONPATH=%CD%"
+     set /p "PILOT_PY="<"_python_path.txt"
+     "%PILOT_PY%" -m openbmi_pilot run --config configs/full.yaml --jobs 1
+
+   The optional RUN_FULL_4_WORKERS_64GB.bat is for PCs with at least 64 GB RAM.
+   It changes concurrency, not the experiment. CPU/RAM are used; GPU is not
+   required. Allow approximately 15–30 GB extra disk space if old caches cannot
+   be reused. The original 40 GB recording download is reused.
+
+IF CONNECTION FAILS
+
+   Confirm the original folder still contains:
+     .venv\Scripts\python.exe
+
+   If needed, run the original package's 01_SETUP_WINDOWS.bat, then connect
+   again here. Do not install this new package into the old environment.
+   See README.md for the full method and troubleshooting.

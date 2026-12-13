@@ -1,0 +1,63 @@
+OPENBMI CONFIRMATION RELEASE VERIFICATION
+6 November 2026; package version 3.0.0.
+
+AUTOMATED CHECKS
+
+328 tests passed, zero failed. The runner reported 640 warnings.
+Tests cover cohort/panel immutability, development-only model/encoder fitting,
+artifact and source fingerprints, all HTTP resume branches, incomplete-file
+handling, SHA provenance, cached/offline reuse, disk-space gates, protected
+paths, command locks, report release, primary inference, Windows atomic-write
+retries and the preserved development algorithms.
+
+GENERATED-DATA INTEGRATION
+
+The final source ran with two workers, four generated training participants,
+two separate generated test participants, both days, all three paradigms and
+all eight frozen representations. All 24 final models and 48 participant/
+condition evaluations completed. All 384 session/calibration scores were
+independently checked from their saved probabilities: maximum CE/J error
+2.22e-16 bits. Labels and events align across representations.
+
+Ordinary restart preserved frozen model files, case checkpoints/predictions,
+and the contract. A changed scientific statement was rejected before metadata
+rewrite. Removing one completion record withheld aggregate output, removed
+stale aggregate tables/plots, and rebuilt only that condition without model
+refitting. Prediction bytes were reproduced. Bounded test caches were removed.
+The result ZIP passed CRC/exclusion checks and includes the frozen contract,
+catalogue, model manifest and all generated test predictions.
+
+DATA ACCESS
+
+All 264 additional official file URLs returned successful HTTP HEAD metadata.
+Total advertised bytes: 182,162,776,295 (182.16 GB / 169.65 GiB).
+This metadata check used HTTP headers. The download step independently
+checks file sizes.
+SHA-256 values produced by the downloader establish local provenance, not a
+publisher-verified checksum. TLS verification stays enabled.
+
+PLATFORM SCOPE
+
+Execution was on macOS in the pinned development environment. Windows access/
+sharing errors were simulated, and all nine launchers were reviewed for CMD
+syntax, CRLF, quoting, path selection and error handling. The software check in
+step 02 repeats tests and the generated-data exercise in the execution
+environment. This verification used generated signals.
+
+The host's bundled Python emitted an ignored multiprocessing cleanup exception
+after successful two-worker runs returned exit code zero. All outputs and
+subsequent single-worker restart checks passed. This host-specific shutdown
+message was specific to the macOS verification run.
+
+REPRODUCIBILITY EVIDENCE
+
+- end_to_end_confirmation_check.json
+- unit_test_summary.json and test_environment.json
+- public_download_headers.json (metadata only)
+- reused_core_fingerprints.json
+- PACKAGE_MANIFEST_SHA256.txt in the package root
+
+Step 03 records hashes of the scientific code and frozen protocol.
+Operational worker-count/path changes do not change the scientific plan.
+The examples directory is explicitly generated-data software output, not EEG
+findings. Keep the original pilot and stage-2 folders available and intact.

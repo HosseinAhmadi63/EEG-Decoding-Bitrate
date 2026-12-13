@@ -1,0 +1,24 @@
+VALIDATION OF WINDOWS STATUS-FILE FIX
+5 November 2026
+
+213 automated tests passed, including 11 focused IO checks for temporary
+WinError 5/32/33 failures, bounded permanent failures, atomicity, cleanup,
+JSON serialization, and concurrent writers.
+
+The installer was applied twice to a copy of the existing experiment outputs:
+all 90 completed condition records were accepted by the actual pipeline's
+resume branch, and all 183 copied result files retained their bytes and
+modification timestamps. The original IO helper was backed up. Incompatible
+scientific source was rejected before modification. Paths with spaces passed.
+
+The scientific run hash remains:
+e621a49e593a5fa93de045963f920315bc2b6d1acaa645abd13c114d185bb1d6
+
+Tests executed on macOS with Windows exceptions simulated. The Windows batch
+launcher and path handling were reviewed statically. The validation used
+saved artifacts and simulated Windows errors.
+
+The new IO helper uses a distinct closed temporary file for each JSON write
+and retries Windows access/sharing errors for at most 9.15 seconds. It retains
+the original destination until atomic replacement succeeds and reports a
+persistent error rather than silently dropping a scientific output.

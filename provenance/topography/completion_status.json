@@ -1,0 +1,17 @@
+{
+  "complete": true,
+  "analysis_sha256": "91c2eaf1be13776a57234945c021573661b9a75f593723d696864437364357a5",
+  "recordings_completed": 264,
+  "updated_utc": "2026-11-10T09:59:09.662303+00:00",
+  "artifacts": {
+    "session_features.csv": "4dab43036d793bc9a4172f5858be2ddd6b5907c30af22f243bba11959a584bc4",
+    "participant_features.csv": "b466270ad78c641196974f728bbe2fd4f22ae222616f5c6b79b5418f0af150ff",
+    "group_features.csv": "cbc9be8abcb942413813d2d42deeec012c25a0bfd08031a26a1ded66fae28b29",
+    "topography_main_3x3.png": "cbe7bce4b38182ed93f2eb72b031f8637eee7445f711c18d1422d1e7cf892422",
+    "topography_main_3x3.pdf": "3ba36c11e80464c66a21d1981c28107ec035b2b275748fc2d647385f47f77f7e",
+    "topography_supplement_3x8.png": "f15976fd9c65df5d04882a8a5d80a8eccd9982d783ca95fe6e801fe25c967191",
+    "topography_supplement_3x8.pdf": "61970634f2a45b32e60277cfdc91aca270b722929f2184f3d1ecb8d91dd67dab",
+    "diagnostic_report.html": "6dc8d8e08950bb184516afcf8ff8c80ed97538cd32f56e61cc20661a69c15747",
+    "replay_provenance.json": "f43b8a69f804bffb706832f6ecb3ca5d559f6f07ca17568c90b202601a778431"
+  }
+}

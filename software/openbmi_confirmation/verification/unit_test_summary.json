@@ -1,0 +1,8 @@
+{
+  "passed": 328,
+  "failed": 0,
+  "warnings_reported": 640,
+  "elapsed_seconds": 16.24,
+  "command": "python -m pytest -q --disable-warnings",
+  "platform": "macOS, existing pinned Python environment; Windows errors simulated and launchers statically checked"
+}

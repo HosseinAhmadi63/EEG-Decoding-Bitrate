@@ -1,0 +1,19 @@
+{
+  "scope": "Generated-signal software check only; development IDs 1-4 and separate confirmation IDs 5-6, both days, all three paradigms and all eight frozen configurations.",
+  "two_worker_fit_and_evaluation": true,
+  "frozen_final_models": 24,
+  "completed_conditions": 48,
+  "completed_participant_task_groups": 6,
+  "session_calibration_rows_independently_checked": 384,
+  "max_independent_ce_j_error": 2.220446049250313e-16,
+  "all_label_event_identities_aligned": true,
+  "ordinary_resume_preserved_models_cases_and_contract": true,
+  "scientific_drift_rejected_before_metadata_rewrite": true,
+  "partial_panel_aggregate_release_blocked_and_stale_outputs_removed": true,
+  "one_missing_condition_rebuilt_without_refitting": true,
+  "all_prediction_bytes_reproduced": true,
+  "bounded_test_cache_removed": true,
+  "return_bundle_crc_and_exclusions_pass": true,
+  "windows_execution": "Simulated Windows errors and statically reviewed launchers; execution was on macOS.",
+  "all_pass": true
+}

@@ -1,0 +1,9 @@
+{
+  "passed": 202,
+  "failed": 0,
+  "warnings": 580,
+  "warning_type": "PyparsingDeprecationWarning in Matplotlib rendering dependencies",
+  "elapsed_seconds": 13.04,
+  "command": "python -m pytest -q",
+  "platform_scope": "macOS, Python 3.12; Windows batch files reviewed statically"
+}

@@ -1,0 +1,34 @@
+{
+  "codec.py": {
+    "sha256": "4a862d02e444fd13a3b8c466d773856ab833444a8a57f574f25bcc679231ecb3",
+    "byte_identical_to_completed_development_source": true
+  },
+  "models.py": {
+    "sha256": "a041e160f71385075d3a8c6f3394c10f6ea92db301334e8654bd4d3796308c86",
+    "byte_identical_to_completed_development_source": true
+  },
+  "metrics.py": {
+    "sha256": "5daea04fab240ae33294cbd0f3eef268dce6b722f56eaec25fc4677ad418dc77",
+    "byte_identical_to_completed_development_source": true
+  },
+  "data.py": {
+    "sha256": "f14301abcfc0e16489aa747c0f7681c3e40b6ba2260de626fb6215afc72af1cc",
+    "byte_identical_to_completed_development_source": true
+  },
+  "contracts.py": {
+    "sha256": "144b2b29ce87f07e5feee4e46eee570aa0bd37cc8408aaa455f57c3f346fc645",
+    "byte_identical_to_completed_development_source": true
+  },
+  "reuse.py": {
+    "sha256": "68616366b258091e5078e3eb4ddd3586431ff86d072775eb35daff479acc963a",
+    "byte_identical_to_completed_development_source": true
+  },
+  "io_utils.py": {
+    "sha256": "21e180e4f455f26cd8ed526ff2cb84240a2c0531e4e4da1194ab858f5a11e3b7",
+    "byte_identical_to_completed_development_source": true
+  },
+  "stage2_pipeline.py": {
+    "sha256": "960e9f7c365f76e371a87d8bccc695c1479d7ea8777ede0cb3679b1996a7bbeb",
+    "byte_identical_to_completed_development_source": true
+  }
+}

@@ -1,0 +1,59 @@
+# Paths resolve against this stage-2 package. AUTO uses local_settings.json from step 01.
+name: SYNTHETIC_STAGE2_SOFTWARE_CHECK
+prior_pilot_dir: null
+prior_results_dir: null
+data_dir: data/synthetic_demo
+work_dir: results/synthetic_demo
+shared_cache_dir: results/demo_cache
+reuse_prior_caches: true
+subjects:
+- 1
+- 2
+- 3
+- 4
+sessions:
+- 1
+paradigms:
+- MI
+- SSVEP
+- ERP
+outer_cv: loso
+outer_test_subjects:
+- 1
+event_index_base: matlab
+inner_splits: 2
+analysis_fs: 250
+seed: 20261103
+n_jobs: 1
+threads_per_worker: 2
+training_storage: auto
+progress_seconds: 15
+bootstrap_resamples: 100
+keep_streams: false
+allow_synthetic: true
+calibration_arms:
+- logistic_oof
+- temperature_oof
+- prior_mix10
+- uncalibrated_softmax
+primary_calibration: logistic_oof
+configurations:
+- reference
+- fp04_fs125
+- fp04_fs250
+- fp08_fs125
+- fp08_fs250
+- fp16_fs125
+- fp16_fs250
+- q04_fs125_b08
+- q04_fs125_b16
+- q04_fs250_b08
+- q04_fs250_b16
+- q08_fs125_b08
+- q08_fs125_b16
+- q08_fs250_b08
+- q08_fs250_b16
+- q16_fs125_b08
+- q16_fs125_b16
+- q16_fs250_b08
+- q16_fs250_b16

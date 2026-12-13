@@ -1,0 +1,34 @@
+{
+  "scope": "Generated-signal integration check, four participants, one day, one held-out participant per paradigm; not EEG results.",
+  "completion_status": {
+    "run_hash": "aeb259827f00dba8c5e168325d2fd546ed5d0b29b885771cbdf6af9c907028f2",
+    "completed_folds": 3,
+    "expected_folds": 3,
+    "completed_conditions": 57,
+    "expected_conditions": 57,
+    "conditions_per_fold": 19,
+    "partial_folds": 0,
+    "complete": true,
+    "failures": [],
+    "warnings": []
+  },
+  "two_worker_execution": true,
+  "ordinary_resume": {
+    "pass": true,
+    "completed_conditions_preserved": 57,
+    "prediction_files_preserved": 57
+  },
+  "one_missing_condition": {
+    "pass": true,
+    "rebuilt_conditions": 1,
+    "other_conditions_preserved": 56,
+    "prediction_bytes_unchanged": true
+  },
+  "return_bundle": {
+    "crc_pass": true,
+    "test_prediction_arrays": 57,
+    "excludes_models_and_training_oof": true,
+    "includes_frozen_protocol_and_configs": true
+  },
+  "all_pass": true
+}

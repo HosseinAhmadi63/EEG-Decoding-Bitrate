@@ -1,0 +1,13 @@
+{
+  "patch_id": "windows-doctor-json-test-2026-11-06",
+  "scope": "Test-only JSON-path comparison correction",
+  "full_test_suite_passed": 328,
+  "doctor_regression_cases_passed": 4,
+  "scientific_fingerprints_unchanged": true,
+  "all_other_existing_file_bytes_and_mtimes_preserved": true,
+  "original_test_backed_up": true,
+  "idempotent_application": true,
+  "path_with_spaces_pass": true,
+  "native_windows_execution": "Not performed here; Windows path representations tested explicitly on macOS.",
+  "all_pass": true
+}

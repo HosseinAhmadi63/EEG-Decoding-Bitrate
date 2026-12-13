@@ -1,0 +1,174 @@
+{
+  "return_archive_fingerprints": {
+    "bring_back_confirmation_results.zip": {
+      "sha256": "66ab60b63c1d29cf1fd972b59267865d79968e9a2c037dab494113713c618dbb",
+      "bytes": 166077438
+    },
+    "bring_back_topography_results.zip": {
+      "sha256": "6e7e4dce772021e0df133b839b1894fd9947f41e218d7bea25f6c1688e80fdf4",
+      "bytes": 9103891
+    }
+  },
+  "confirmation_fingerprints": {
+    "protocol_sha256": "421a1cbe314b8946353a7ed8f27ffac519de1a6eb8975aafbd8dbe8bd5446880",
+    "model_manifest_sha256": "d5d5d139915a080e40ef7bb496800e91ef5f965c4c6bebc681db9e05744a3846",
+    "test_catalog_sha256": "66f95407db87f0288d433dd7da47a9548aa52d9cb031df479bace13b4e3aad45",
+    "run_sha256": "529305a398f0dc583d8ea36c3be1c1ab05f98d1147672cedfb978ac6a41eafdd"
+  },
+  "frozen_confirmation_sources_matched": 11,
+  "topography_sources_matched": 4,
+  "topography_analysis_sha256": "91c2eaf1be13776a57234945c021573661b9a75f593723d696864437364357a5",
+  "portable_confirmation_metadata": {
+    "config_resolved.portable.json": {
+      "original_member": "config_resolved.json",
+      "original_sha256": "df04831a9b6370b8be7dde46fc8765ae2ec67198eaf99a7da7a59b0108a510eb",
+      "portable_sha256": "e96c2500cdd68b94b4fc212a438ecc355b4be233c848f55cdd42cb1f1bab31b7"
+    },
+    "test_data_manifest.portable.json": {
+      "original_member": "test_data_manifest.json",
+      "original_sha256": "d5f0544e62a632851974190023ea96394409231fbd80d8a91541f22a173b275b",
+      "portable_sha256": "3dd01e98fdbd0c26f80869a8bdba50574c1515cfc9d3f1aa6a8465ef8c42f65d"
+    },
+    "environment.portable.json": {
+      "original_member": "environment.json",
+      "original_sha256": "f7b2b88c74e175c1a1d7a774109b7349a9be7057080f3eb291026c5dc7932bfd",
+      "portable_sha256": "2ddd0f58b6e406265efaa9320ab66a47cc92caab4a3320d8b8fa90fe2bd86310"
+    }
+  },
+  "scalp_replay_evidence": {
+    "path": "data/confirmation/topography_replay_evidence.zip",
+    "sha256": "0ccc8b8aab35cc4aee81cd60f4c3754893edac78740d3ac1a455bc53bf358e82",
+    "bytes": 5740335,
+    "members": 3216
+  },
+  "replay_requirements_sha256": "d86ef4e65eea78bffc62df62ee23875cb63787aea6009ef896482ae3cf04c390",
+  "included_windows_fixes": {
+    "stage2_status_file_retry": {
+      "member": "openbmi_stage2/openbmi_pilot/io_utils.py",
+      "patched_member_sha256": "21e180e4f455f26cd8ed526ff2cb84240a2c0531e4e4da1194ab858f5a11e3b7"
+    },
+    "confirmation_windows_json_path_test": {
+      "member": "openbmi_confirmation/tests/test_confirmation_cli.py",
+      "patched_member_sha256": "7dd6ccaa002f295cb3edcbb49f7ecddce56665b81b5476d24679c4b6e47b8c7b"
+    }
+  },
+  "original_software_archives": {
+    "OpenBMI_Pilot_Code_Only.zip": {
+      "sha256": "356d33c9648acaf60129abe82f8e5028e6a795c6a3dd080e938ba837714b6f88",
+      "bytes": 3245131,
+      "comparison_with_recorded_source": {
+        "__init__.py": "identical",
+        "__main__.py": "identical",
+        "cli.py": "identical",
+        "codec.py": "identical",
+        "contracts.py": "identical",
+        "data.py": "identical",
+        "io_utils.py": "identical",
+        "metrics.py": "identical",
+        "models.py": "identical",
+        "pipeline.py": "identical",
+        "preview.py": "identical",
+        "report.py": "identical",
+        "synthetic.py": "identical"
+      }
+    },
+    "OpenBMI_Stage2_Windows.zip": {
+      "sha256": "1f12957fbce74e6768831d17c7dad9395f511c41093fbe112dddbd77b158dacd",
+      "bytes": 336607,
+      "comparison_with_recorded_source": {
+        "__init__.py": "identical",
+        "__main__.py": "identical",
+        "cli.py": "identical",
+        "codec.py": "identical",
+        "contracts.py": "identical",
+        "data.py": "identical",
+        "io_utils.py": "identical",
+        "metrics.py": "identical",
+        "models.py": "identical",
+        "pipeline.py": "identical",
+        "preview.py": "identical",
+        "report.py": "identical",
+        "reuse.py": "identical",
+        "stage2_cli.py": "identical",
+        "stage2_pipeline.py": "identical",
+        "stage2_report.py": "identical",
+        "synthetic.py": "identical"
+      }
+    },
+    "OpenBMI_Confirmation_Windows.zip": {
+      "sha256": "d490d0523c600fcbe103e07b1d7809e04bda341d93086e1908b5bc50bd7eb9cb",
+      "bytes": 310257
+    },
+    "OpenBMI_Topography_Windows.zip": {
+      "sha256": "253f79817ead0a50118f7cd60545dbf11902b434d5fa83381057ae4d4565b48c",
+      "bytes": 23105
+    }
+  },
+  "original_confirmation_package_methods_comparison": {
+    "README.md": "differs",
+    "START_HERE.txt": "differs",
+    "FROZEN_PROTOCOL.md": "identical",
+    "requirements.txt": "identical",
+    "requirements-lock-py312.txt": "identical",
+    "pyproject.toml": "identical",
+    "openbmi_pilot/__init__.py": "identical",
+    "openbmi_pilot/__main__.py": "identical",
+    "openbmi_pilot/cli.py": "identical",
+    "openbmi_pilot/codec.py": "identical",
+    "openbmi_pilot/confirmation_cli.py": "identical",
+    "openbmi_pilot/confirmation_contract.py": "identical",
+    "openbmi_pilot/confirmation_download.py": "identical",
+    "openbmi_pilot/confirmation_pipeline.py": "identical",
+    "openbmi_pilot/confirmation_report.py": "identical",
+    "openbmi_pilot/contracts.py": "identical",
+    "openbmi_pilot/data.py": "identical",
+    "openbmi_pilot/io_utils.py": "identical",
+    "openbmi_pilot/metrics.py": "identical",
+    "openbmi_pilot/models.py": "identical",
+    "openbmi_pilot/pipeline.py": "identical",
+    "openbmi_pilot/preview.py": "identical",
+    "openbmi_pilot/report.py": "identical",
+    "openbmi_pilot/reuse.py": "identical",
+    "openbmi_pilot/stage2_cli.py": "identical",
+    "openbmi_pilot/stage2_pipeline.py": "identical",
+    "openbmi_pilot/stage2_report.py": "identical",
+    "openbmi_pilot/synthetic.py": "identical",
+    "configs/demo.yaml": "identical",
+    "configs/full.yaml": "identical"
+  },
+  "public_source_edits_sha256": {
+    "openbmi_confirmation/07_PACKAGE_RESULTS.bat": "2d40acbfa90aa939d56a751729b4923c61e2b33da7f68edf74e9632eba745b34",
+    "openbmi_confirmation/README.md": "b560d666fbaaffc7c50dfb0e08276085890fa6eff9b55fcb68a8ba3edec87574",
+    "openbmi_confirmation/STAGE2_PROTOCOL.md": "151c3d09bcd3c63298e4680a1c27ae0a2132f7db0ce5249c71f54f67d47f4874",
+    "openbmi_confirmation/START_HERE.txt": "d58570113f78055bdf843a6de69b7698e8d75497db64fe30affd4aed8021a34b",
+    "openbmi_confirmation/openbmi_pilot/report.py": "98359af55bccd75026778b8b2cfb89dc7e9dc0de35fc34e619887e59b847d82b",
+    "openbmi_confirmation/openbmi_pilot/stage2_report.py": "4aeadb853233fedba8f8034b71f6e3a041e663a38935ff56d5a4a6a58d923769",
+    "openbmi_confirmation/verification/TESTING.txt": "0fb70fbfacf92d855c68b6de336c2a8d8b03ee719aafcb0b16cc6ef71cc09b9f",
+    "openbmi_confirmation/verification/test_environment.json": "f0dc6c20a0cb936ffd104c4f9dd6af5d0d78f61a463cc13b388e97d87715453e",
+    "openbmi_pilot/07_PACKAGE_RESULTS.bat": "1ff25667dadaa0582ea263c16d4427d69f1551e3e7020a54d30b5e28f8375333",
+    "openbmi_pilot/README.md": "dfdf4b13d546bd9909c94934b42c5eeb7629a0f307838ce3a82a041e0de9a045",
+    "openbmi_pilot/START_HERE.txt": "60db7270fe49cd68a204588b65af4ff22cec15ef2abb93e041b408e88d8f2794",
+    "openbmi_pilot/examples/synthetic_diagnostic_report.html": "4298746513c3e6cb7e9957cebc5d0504151e706b4478581239d953d69a03ca10",
+    "openbmi_pilot/openbmi_pilot/report.py": "98359af55bccd75026778b8b2cfb89dc7e9dc0de35fc34e619887e59b847d82b",
+    "openbmi_pilot/verification/TESTING.md": "856ef25f679e438ba53a9a8c97fc3bb762ffd21ffc60a216ad6163871d6d45fe",
+    "openbmi_pilot/verification/environment_local.json": "f0dc6c20a0cb936ffd104c4f9dd6af5d0d78f61a463cc13b388e97d87715453e",
+    "openbmi_pilot/verification/real_erp_recording_check.json": "25f183ae5ca71d632e69faee06d6a333c1f71a991bb46101f9a33dda794fd62c",
+    "openbmi_pilot/verification/real_recording_formats_check.json": "4541fc88c2b181e97fdef3f3ed02807f80450809d3186a4afac6e84f61355336",
+    "openbmi_stage2/01_CONNECT_EXISTING_PILOT.bat": "1fc3317ff641c76abea7e2ae9655ce38751cb08f2d6f869eb7fcb94ce39ce839",
+    "openbmi_stage2/06_PACKAGE_RESULTS.bat": "500946a8cda8a54cef0ec6c63e97df6277f3233c1430b4220a84bb1d38f84a06",
+    "openbmi_stage2/07_REFRESH_REPORT.bat": "d8fca9b94b2457d15986dd848291e0c2ea76d586cae1acbb3d526bdd658290e6",
+    "openbmi_stage2/README.md": "f11056a7d77f33aa1770ca4e190a6c1d861dfc3ecc345d099b8ee0be106ca7e5",
+    "openbmi_stage2/STAGE2_PROTOCOL.md": "151c3d09bcd3c63298e4680a1c27ae0a2132f7db0ce5249c71f54f67d47f4874",
+    "openbmi_stage2/START_HERE.txt": "9998f49c7b87803334383012a92e6e534eb55bdac5a125cf9de9e5b3382fd9a9",
+    "openbmi_stage2/examples/READ_ME.txt": "351c104a67a6bc8e53366689cad8cfa2d666ecfc3e08394386f63b70144c5e77",
+    "openbmi_stage2/examples/SYNTHETIC_software_check_report.html": "6640685b290708a5f0cf64ddb4c71ad9d9fd107ae60d161ac002e0bc8e45b644",
+    "openbmi_stage2/openbmi_pilot/report.py": "98359af55bccd75026778b8b2cfb89dc7e9dc0de35fc34e619887e59b847d82b",
+    "openbmi_stage2/openbmi_pilot/stage2_report.py": "4aeadb853233fedba8f8034b71f6e3a041e663a38935ff56d5a4a6a58d923769",
+    "openbmi_stage2/verification/TESTING.md": "7c14227ae7e5056ddfa555ec8fe86834df85d5428173f505da441b7ea8cdd6d0",
+    "openbmi_stage2/verification/WINDOWS_JSON_FIX.txt": "b8ef12e91a5cf0249a8f14ca9aaa46392b82e8d62cffabfd9bee74cf42e6cae1",
+    "openbmi_stage2/verification/test_environment.json": "fc277e881131f242325cdf99219e040d8fb8770d3244465f0113d7d678600f74",
+    "openbmi_topography/START_HERE.txt": "658752ca831b55df444fd7dbbdf969d0956513a99ce9078fba28c9a7cf8aea8d",
+    "openbmi_topography/VALIDATION.txt": "af0865bcb37852fdab1c1d98660f7bdcb264145eb2312ffea1d3cfca9dd0f5b1",
+    "openbmi_topography/_RUN_TOPOGRAPHY_STEP.bat": "22e85da2c1a09fabdc3bbb7b9ef66fb5b8b7c0b6abc94ea41f42f1780a15a859"
+  }
+}

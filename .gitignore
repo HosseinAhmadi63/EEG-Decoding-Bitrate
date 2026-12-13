@@ -1,0 +1,15 @@
+# Environments, generated artifacts, and machine-local configuration
+.venv/
+__pycache__/
+.pytest_cache/
+.plot_cache/
+.DS_Store
+*.pyc
+*.mat
+*.part
+*.joblib
+replay/
+regenerated_figures/
+results/
+local_settings.json
+_python_path.txt

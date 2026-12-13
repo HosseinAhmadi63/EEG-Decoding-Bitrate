@@ -1,0 +1,273 @@
+{
+  "schema": 1,
+  "protocol_hash": "421a1cbe314b8946353a7ed8f27ffac519de1a6eb8975aafbd8dbe8bd5446880",
+  "training_hash": "36457bce894b409b700834ba5f01616fefa0b51d577782a8f65ed21fe5274234",
+  "models": [
+    {
+      "paradigm": "ERP",
+      "configuration": "fp04_fs125",
+      "directory": "trained/ERP/fp04_fs125",
+      "condition_hash": "063c7ba775294ea63c9d188dac904e3c75747e7f65338711638bf682e0c1be49",
+      "artifacts": {
+        "decoder.joblib": "3125de481cca4b85d72a49f4f17d06720cc430ef66656fcedb817a9579ac25e3",
+        "quantizer.json": "76aae198170ab09b465154b757ed0b78e82968f7093f1a6cc931b5bbb2b6db87",
+        "fit_audit.json": "21e254e830777763e1d8b8ad127e052cb20b8ede07ce9f1d42f99fa254fc1d27"
+      }
+    },
+    {
+      "paradigm": "ERP",
+      "configuration": "fp08_fs125",
+      "directory": "trained/ERP/fp08_fs125",
+      "condition_hash": "93aaa558f0eca37dc6af0b4f2eba1e344d0e04480bfa71d9e67826f86822471b",
+      "artifacts": {
+        "decoder.joblib": "e89b7c7422d5301b6fb9f425484e6f5897a4dc96fa482abe4f2bb2c1720d4a41",
+        "quantizer.json": "6f801fa1bb69436b0a71bfbabb15ee65bc5e896bfeef0c1a00770a08b2366d55",
+        "fit_audit.json": "67101c776a3cbb8848760465e01be87f41fdab906d972a2aaed24dfcdc589940"
+      }
+    },
+    {
+      "paradigm": "ERP",
+      "configuration": "fp08_fs250",
+      "directory": "trained/ERP/fp08_fs250",
+      "condition_hash": "c47e87147fb755370c5b13fbeeddae06c5ff00cdcd4c3a79f93bb6f181ee699a",
+      "artifacts": {
+        "decoder.joblib": "4a35d70d770b2fa22d16ba653ab45b5d44a384d6515832a4aaebf3b88b69992a",
+        "quantizer.json": "13fafce67cedc65b08cd0fa3e4b8334a067c0e0acf26226b19f720ee7f81ffde",
+        "fit_audit.json": "487fc9362ced3e70cc825e9fc15f7aed481c0bce1ec29edfb18fbe3b75c950e0"
+      }
+    },
+    {
+      "paradigm": "ERP",
+      "configuration": "q04_fs125_b16",
+      "directory": "trained/ERP/q04_fs125_b16",
+      "condition_hash": "2ebde3de61930f670eb2c16042ecc21fba7e170037fc064ea543bf5b7939d4e5",
+      "artifacts": {
+        "decoder.joblib": "a2f1087e2062dbe2406c03f883d6231eb2a0c43c7837082981709d8be3a68fdb",
+        "quantizer.json": "3c4608654c0ab865eba3286de83ca0a69c9d3a3fcae14516cfa7de7a71616e28",
+        "fit_audit.json": "4ba086c33862faf4f8d01fa21cb0e8fe1cb88b6d986f4fd2d3d9f7291086a7a1"
+      }
+    },
+    {
+      "paradigm": "ERP",
+      "configuration": "q08_fs125_b08",
+      "directory": "trained/ERP/q08_fs125_b08",
+      "condition_hash": "503f356fcb62c42c2e7c447e1a893db75999e00446fe3f123ecd6dcb4693b3d4",
+      "artifacts": {
+        "decoder.joblib": "539c9c702a01fd926545c6b2359b4fa21f237bc9786f99146faa6495daf0d4a8",
+        "quantizer.json": "137e0fac9de034435b71fd0a6bdef21d84282848086e2bc43b8407e68b78277f",
+        "fit_audit.json": "9a738a80d6c758edd27ffaa86812468f1ab8f08941dff7a3d2cb8cd090e36db0"
+      }
+    },
+    {
+      "paradigm": "ERP",
+      "configuration": "q08_fs125_b16",
+      "directory": "trained/ERP/q08_fs125_b16",
+      "condition_hash": "aee8aff804a38212d22f412e3db4b0dfb88fd287fffc79d3fbe009096b0d114e",
+      "artifacts": {
+        "decoder.joblib": "c00aef62b50ac29fbc5632ba8742da51a52275fe4e4ea8a6a9cc53e917f7fa98",
+        "quantizer.json": "50b1317ad9d84615d4336409ab4d8efee974c0ded2fb8c90fbf4d26c784252a8",
+        "fit_audit.json": "ba829e5e3d7bfb592b79b38ee5d795c77dab79216677f088f9b7e59467bb39d2"
+      }
+    },
+    {
+      "paradigm": "ERP",
+      "configuration": "q08_fs250_b08",
+      "directory": "trained/ERP/q08_fs250_b08",
+      "condition_hash": "4052591d9888cc1798442c1efda04673b253bce7d11014ecfd0a6cf8bb586403",
+      "artifacts": {
+        "decoder.joblib": "cc370426b5509ec074aecd1ca7dcb478e60cc98d61051bc2155063505fce6567",
+        "quantizer.json": "e13560c9372bc3979ed986a94c0dc82dea12bd0434a9844e34d80d610eda13f1",
+        "fit_audit.json": "b37683961353bb61bd3bd974567ab4fc7de5abbbf16dae0b862499b8cf87b7a6"
+      }
+    },
+    {
+      "paradigm": "ERP",
+      "configuration": "reference",
+      "directory": "trained/ERP/reference",
+      "condition_hash": "99193110a9cd4968b3fb2af99394878f9079aa54e4130956f58702418de0174b",
+      "artifacts": {
+        "decoder.joblib": "92e72d7e0408d1ae41326fffdec2d29363448d7c875050c8149159a9b94a0c06",
+        "quantizer.json": "0b448ccd59fd06e193584849b43ecf4d66df640d6f0c98bf2b727fb97dc461b1",
+        "fit_audit.json": "810648151824188bc964cf5ec7a9463ee54da70cd806f32301de32af63892bc9"
+      }
+    },
+    {
+      "paradigm": "MI",
+      "configuration": "fp04_fs125",
+      "directory": "trained/MI/fp04_fs125",
+      "condition_hash": "063c7ba775294ea63c9d188dac904e3c75747e7f65338711638bf682e0c1be49",
+      "artifacts": {
+        "decoder.joblib": "63a48da767c7b4d3954d1609f2140c4e14cf6ad42b202cddb3f18297420f44db",
+        "quantizer.json": "76aae198170ab09b465154b757ed0b78e82968f7093f1a6cc931b5bbb2b6db87",
+        "fit_audit.json": "9582c78f530c73d1f0d18759d63cf8e6f29741de18c6e0d9b8fb6085c888ddc0"
+      }
+    },
+    {
+      "paradigm": "MI",
+      "configuration": "fp08_fs125",
+      "directory": "trained/MI/fp08_fs125",
+      "condition_hash": "93aaa558f0eca37dc6af0b4f2eba1e344d0e04480bfa71d9e67826f86822471b",
+      "artifacts": {
+        "decoder.joblib": "8a0caf6ba6598a56c9fe521b1161c4b375f3e3d4b4c3f94f42fb21cf6ee93762",
+        "quantizer.json": "6f801fa1bb69436b0a71bfbabb15ee65bc5e896bfeef0c1a00770a08b2366d55",
+        "fit_audit.json": "ddfc370529c6fcfef6bee27d8a3195e37d934f258702362a90f75c3c7e78f442"
+      }
+    },
+    {
+      "paradigm": "MI",
+      "configuration": "fp08_fs250",
+      "directory": "trained/MI/fp08_fs250",
+      "condition_hash": "c47e87147fb755370c5b13fbeeddae06c5ff00cdcd4c3a79f93bb6f181ee699a",
+      "artifacts": {
+        "decoder.joblib": "896a708c966d50e7414993608b72bb439309454dd080ff2e8ce70d009d9f0dec",
+        "quantizer.json": "13fafce67cedc65b08cd0fa3e4b8334a067c0e0acf26226b19f720ee7f81ffde",
+        "fit_audit.json": "2a140783f2659fc0d08e8c9bd6bb8fff7adf75492ef1663bb1951c8ffd42d5bd"
+      }
+    },
+    {
+      "paradigm": "MI",
+      "configuration": "q04_fs125_b16",
+      "directory": "trained/MI/q04_fs125_b16",
+      "condition_hash": "2ebde3de61930f670eb2c16042ecc21fba7e170037fc064ea543bf5b7939d4e5",
+      "artifacts": {
+        "decoder.joblib": "5f0f14a9b841563b34a4816fd7d3f29bc0e33b9c5abd203f8230d22a46b74d39",
+        "quantizer.json": "f8b5c62434426111c767fb9d24d83fe231893b5f1a781f62b554938651b8d36e",
+        "fit_audit.json": "b36a8e202356ef583315c7050d535013bcc29d8d5d01e41d506ef7f38e467187"
+      }
+    },
+    {
+      "paradigm": "MI",
+      "configuration": "q08_fs125_b08",
+      "directory": "trained/MI/q08_fs125_b08",
+      "condition_hash": "503f356fcb62c42c2e7c447e1a893db75999e00446fe3f123ecd6dcb4693b3d4",
+      "artifacts": {
+        "decoder.joblib": "6f7e939d250f4e5c001733501d0d8a1b80a2cf357b649ae402b55c98b40754d6",
+        "quantizer.json": "dc96585a4a4fd80ab904512982e772a13ee2c8e6223e8ef0a402acc339ac4eb7",
+        "fit_audit.json": "76c0f56f883517a1fc41009258480a7276a38d943818ba103f80bb913eba8980"
+      }
+    },
+    {
+      "paradigm": "MI",
+      "configuration": "q08_fs125_b16",
+      "directory": "trained/MI/q08_fs125_b16",
+      "condition_hash": "aee8aff804a38212d22f412e3db4b0dfb88fd287fffc79d3fbe009096b0d114e",
+      "artifacts": {
+        "decoder.joblib": "7481609414acfdc8fd36d719d910b5986896c89460754b8524b81d8f135b18bf",
+        "quantizer.json": "8af585ca6637cf98da9bd58cd1c2b25ba5e9100627b635a6e16f7d84652e5458",
+        "fit_audit.json": "ac21d92de8d7456a470360678a205634dece4f30cd769828ac2e09a9ab4294be"
+      }
+    },
+    {
+      "paradigm": "MI",
+      "configuration": "q08_fs250_b08",
+      "directory": "trained/MI/q08_fs250_b08",
+      "condition_hash": "4052591d9888cc1798442c1efda04673b253bce7d11014ecfd0a6cf8bb586403",
+      "artifacts": {
+        "decoder.joblib": "4aab6d172cbacaa2c370f30316a540094a13dc5a882d6520b898d71733ea9f82",
+        "quantizer.json": "258486b0bfc8a6919a0cf0ea78c73d5f76f0b5b07f7497be24947f8681c72ad9",
+        "fit_audit.json": "1f6229678db8b229e2dc8635b73f0fa099c3ee5b4904a856c5c6af2004808cfc"
+      }
+    },
+    {
+      "paradigm": "MI",
+      "configuration": "reference",
+      "directory": "trained/MI/reference",
+      "condition_hash": "99193110a9cd4968b3fb2af99394878f9079aa54e4130956f58702418de0174b",
+      "artifacts": {
+        "decoder.joblib": "194d31fa0927cbf597d9477efd7fc88a552e5d47ec2ac4c4705108d973b79569",
+        "quantizer.json": "0b448ccd59fd06e193584849b43ecf4d66df640d6f0c98bf2b727fb97dc461b1",
+        "fit_audit.json": "7664ee51ed5fd542e3ca531560f8841f6c0af689afdefd73e2406640cc889542"
+      }
+    },
+    {
+      "paradigm": "SSVEP",
+      "configuration": "fp04_fs125",
+      "directory": "trained/SSVEP/fp04_fs125",
+      "condition_hash": "063c7ba775294ea63c9d188dac904e3c75747e7f65338711638bf682e0c1be49",
+      "artifacts": {
+        "decoder.joblib": "dff887f5d3c690fe667794abba9848356d87cf0b1eeabc38600be0459463553f",
+        "quantizer.json": "76aae198170ab09b465154b757ed0b78e82968f7093f1a6cc931b5bbb2b6db87",
+        "fit_audit.json": "9b2d39d0043a3ac18d6ffb20aa47e01a2f00b2fc7b402a7322bd0f8b4031d66e"
+      }
+    },
+    {
+      "paradigm": "SSVEP",
+      "configuration": "fp08_fs125",
+      "directory": "trained/SSVEP/fp08_fs125",
+      "condition_hash": "93aaa558f0eca37dc6af0b4f2eba1e344d0e04480bfa71d9e67826f86822471b",
+      "artifacts": {
+        "decoder.joblib": "29918de2c449a289b9de9996715800ff87c3b553d31bb8b4583f0b1f628e6b34",
+        "quantizer.json": "6f801fa1bb69436b0a71bfbabb15ee65bc5e896bfeef0c1a00770a08b2366d55",
+        "fit_audit.json": "4bab7b9f5a026972bf5a3b8711359ce4ebdf9ff671172e8a063601921ce28b2a"
+      }
+    },
+    {
+      "paradigm": "SSVEP",
+      "configuration": "fp08_fs250",
+      "directory": "trained/SSVEP/fp08_fs250",
+      "condition_hash": "c47e87147fb755370c5b13fbeeddae06c5ff00cdcd4c3a79f93bb6f181ee699a",
+      "artifacts": {
+        "decoder.joblib": "4a2502b9fa6b89e875a909378b132427befea54c4e1581c9542e3e2dfc3f3bf0",
+        "quantizer.json": "13fafce67cedc65b08cd0fa3e4b8334a067c0e0acf26226b19f720ee7f81ffde",
+        "fit_audit.json": "4a2c332f7507b8e1d4f0cddc01f458d3b8f4ffae8b5c4da80dccf19929a3f6a3"
+      }
+    },
+    {
+      "paradigm": "SSVEP",
+      "configuration": "q04_fs125_b16",
+      "directory": "trained/SSVEP/q04_fs125_b16",
+      "condition_hash": "2ebde3de61930f670eb2c16042ecc21fba7e170037fc064ea543bf5b7939d4e5",
+      "artifacts": {
+        "decoder.joblib": "8a2437389c04898a114cc94c36cbe7867b3091cb0253516e84c22638a2bc54b4",
+        "quantizer.json": "7703904268123f2452a86981483de22d1418f9b3d06c48e1afea8893e11e421e",
+        "fit_audit.json": "52acc0cfdecd7d10f77022425c591427f5331268371120fddf1c13164816fdb7"
+      }
+    },
+    {
+      "paradigm": "SSVEP",
+      "configuration": "q08_fs125_b08",
+      "directory": "trained/SSVEP/q08_fs125_b08",
+      "condition_hash": "503f356fcb62c42c2e7c447e1a893db75999e00446fe3f123ecd6dcb4693b3d4",
+      "artifacts": {
+        "decoder.joblib": "9a7d06547a6be9099eb037679fe46987b6fc76b1fa7a5f6de5060c208d46f20c",
+        "quantizer.json": "107d6444dc7c4632b7e2085d4599476b7446030140e6d6f1c608485c402b1dc4",
+        "fit_audit.json": "becc43ddb1fc5a0fb9a55a22924af9e8eefd4ebb3c20c9f367056b1c1646700c"
+      }
+    },
+    {
+      "paradigm": "SSVEP",
+      "configuration": "q08_fs125_b16",
+      "directory": "trained/SSVEP/q08_fs125_b16",
+      "condition_hash": "aee8aff804a38212d22f412e3db4b0dfb88fd287fffc79d3fbe009096b0d114e",
+      "artifacts": {
+        "decoder.joblib": "d5343829c7b8c097267306c69663e647defc9de92e514e7ffc9f68f5bb823288",
+        "quantizer.json": "f5a8fece2e9aaba9e90d479f9fab50b0c64ff802457d2cacbcf4932c04e17643",
+        "fit_audit.json": "77fab6a7e90089de25e66339c2152b0efd978a7a24adb99176e652c6579c872d"
+      }
+    },
+    {
+      "paradigm": "SSVEP",
+      "configuration": "q08_fs250_b08",
+      "directory": "trained/SSVEP/q08_fs250_b08",
+      "condition_hash": "4052591d9888cc1798442c1efda04673b253bce7d11014ecfd0a6cf8bb586403",
+      "artifacts": {
+        "decoder.joblib": "4eb61d66b6318081b9f4095ae2530d30584ed631dcdff7d5f4caa6da930626d8",
+        "quantizer.json": "b2d943c015f213147c4121504a843c36f01dd520bd305efb2e9adc1f5adcdc39",
+        "fit_audit.json": "0eb79f9ae94a4544a3e10b475963b3dd77a165fa353de88e4456ba0aa9c014b3"
+      }
+    },
+    {
+      "paradigm": "SSVEP",
+      "configuration": "reference",
+      "directory": "trained/SSVEP/reference",
+      "condition_hash": "99193110a9cd4968b3fb2af99394878f9079aa54e4130956f58702418de0174b",
+      "artifacts": {
+        "decoder.joblib": "59660563f8460217d597802435cd97cd4e6673be2e953c351c1c4f4ed8a59c0f",
+        "quantizer.json": "0b448ccd59fd06e193584849b43ecf4d66df640d6f0c98bf2b727fb97dc461b1",
+        "fit_audit.json": "6693fd712c6bdfbec410f986366060f4de53dc4f9bd22ecf57157aa2f08f366a"
+      }
+    }
+  ],
+  "manifest_digest": "d5d5d139915a080e40ef7bb496800e91ef5f965c4c6bebc681db9e05744a3846",
+  "complete": true
+}

@@ -1,0 +1,578 @@
+{
+  "schema": 1,
+  "scientific_config": {
+    "training_subjects": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "test_subjects": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54
+    ],
+    "sessions": [
+      1,
+      2
+    ],
+    "paradigms": [
+      "MI",
+      "SSVEP",
+      "ERP"
+    ],
+    "configurations": [
+      "reference",
+      "fp04_fs125",
+      "fp08_fs125",
+      "fp08_fs250",
+      "q04_fs125_b16",
+      "q08_fs125_b08",
+      "q08_fs125_b16",
+      "q08_fs250_b08"
+    ],
+    "calibration_arms": [
+      "logistic_oof",
+      "temperature_oof",
+      "prior_mix10",
+      "uncalibrated_softmax"
+    ],
+    "primary_calibration": "logistic_oof",
+    "inner_splits": 3,
+    "seed": 20261103,
+    "analysis_fs": 250,
+    "event_index_base": "matlab",
+    "bootstrap_resamples": 20000,
+    "signflip_resamples": 200000,
+    "alpha": 0.05,
+    "primary_tests": [
+      {
+        "name": "SSVEP_precision_at_8k",
+        "paradigm": "SSVEP",
+        "first": "q04_fs125_b16",
+        "second": "q08_fs125_b08",
+        "alternative": "greater"
+      },
+      {
+        "name": "P300_channels_at_8k",
+        "paradigm": "ERP",
+        "first": "q08_fs125_b08",
+        "second": "q04_fs125_b16",
+        "alternative": "greater"
+      }
+    ],
+    "cohort_statement": "Participants 11-54 are untouched confirmation subjects; participants 1-10 are the only development/training subjects. User selected all 44 on 2026-11-06.",
+    "allow_synthetic": false
+  },
+  "source_sha256": {
+    "confirmation_contract.py": "87c38c40cf5b3c57c303df8c1c167c131eb6778e610009e0016dc1411b02d771",
+    "confirmation_pipeline.py": "165f84f03421ae790856ad4a421f849f524fcb2b4dfae5b0129a12102884bf39",
+    "confirmation_report.py": "de7d84773a61e12dfe8af4dd62b920c1f3378ae3fd326a6a0dfe0d6b137e8004",
+    "stage2_pipeline.py": "960e9f7c365f76e371a87d8bccc695c1479d7ea8777ede0cb3679b1996a7bbeb",
+    "codec.py": "4a862d02e444fd13a3b8c466d773856ab833444a8a57f574f25bcc679231ecb3",
+    "models.py": "a041e160f71385075d3a8c6f3394c10f6ea92db301334e8654bd4d3796308c86",
+    "metrics.py": "5daea04fab240ae33294cbd0f3eef268dce6b722f56eaec25fc4677ad418dc77",
+    "data.py": "f14301abcfc0e16489aa747c0f7681c3e40b6ba2260de626fb6215afc72af1cc",
+    "contracts.py": "144b2b29ce87f07e5feee4e46eee570aa0bd37cc8408aaa455f57c3f346fc645",
+    "reuse.py": "68616366b258091e5078e3eb4ddd3586431ff86d072775eb35daff479acc963a",
+    "FROZEN_PROTOCOL.md": "e15e8a5c9f2df22bc5d2f18d15579828aceaf56ebbf99ec7a67e07239d7ff1a7"
+  },
+  "runtime": {
+    "python": "3.12.10",
+    "versions": {
+      "numpy": "2.2.6",
+      "scipy": "1.15.3",
+      "scikit-learn": "1.6.1",
+      "mne": "1.9.0",
+      "joblib": "1.4.2",
+      "threadpoolctl": "3.6.0"
+    }
+  },
+  "training_records": [
+    {
+      "subject": 1,
+      "session": 1,
+      "paradigm": "ERP",
+      "source_sha256": "8cb4217a6f72466448b8259bb8f072c25f81437c075b0619ea14686eea0848b2"
+    },
+    {
+      "subject": 1,
+      "session": 1,
+      "paradigm": "MI",
+      "source_sha256": "da1e4ce677f95bf2feed9ba0bc5edaef9daa4fb5ef2102d90fdcece69cc48b5c"
+    },
+    {
+      "subject": 1,
+      "session": 1,
+      "paradigm": "SSVEP",
+      "source_sha256": "cba21402e2a1811d3cad52565187a30cb3a5dfe9abc8bbd98a358701cd7eb882"
+    },
+    {
+      "subject": 1,
+      "session": 2,
+      "paradigm": "ERP",
+      "source_sha256": "6a1e775868b4e77518b91b32696ede5103766694577ef03de466632441e8b217"
+    },
+    {
+      "subject": 1,
+      "session": 2,
+      "paradigm": "MI",
+      "source_sha256": "5b8f0664dae03306328927e1fb43242f00d0335aad21aacb09db355f7301bb58"
+    },
+    {
+      "subject": 1,
+      "session": 2,
+      "paradigm": "SSVEP",
+      "source_sha256": "f277bfd9a50ac580e8f752186216f078dfa96cea9e7f426d360a87261495c3be"
+    },
+    {
+      "subject": 2,
+      "session": 1,
+      "paradigm": "ERP",
+      "source_sha256": "e911d4e268dfb166c90a3ee0ec420ccd7b03df53823fa3df369f0ebbd66b07d6"
+    },
+    {
+      "subject": 2,
+      "session": 1,
+      "paradigm": "MI",
+      "source_sha256": "2f281b03f5493251855d65c4da107bd38ff1540aca0ea4b308b420c21bb89c66"
+    },
+    {
+      "subject": 2,
+      "session": 1,
+      "paradigm": "SSVEP",
+      "source_sha256": "cef9e93726907557c7e267d47dbefab5dd41af997e590e958ebfd4f6a6eb7696"
+    },
+    {
+      "subject": 2,
+      "session": 2,
+      "paradigm": "ERP",
+      "source_sha256": "37f8779e527c9f0da7974c3a4ec60ea869246127795e83befe702959f76eebf4"
+    },
+    {
+      "subject": 2,
+      "session": 2,
+      "paradigm": "MI",
+      "source_sha256": "4ee0261feda7bd3588fa8a60ac4d9188331571e35ac5d87f379252adcaf1e1bb"
+    },
+    {
+      "subject": 2,
+      "session": 2,
+      "paradigm": "SSVEP",
+      "source_sha256": "6a2508047b7dd26694e0ee24a022b663719ca3b724b44ca22ff2ead72112b78a"
+    },
+    {
+      "subject": 3,
+      "session": 1,
+      "paradigm": "ERP",
+      "source_sha256": "b1dd15e1e40e5ad502ab53fbfac40322337ce70e14bda146279e9aeeb2da257b"
+    },
+    {
+      "subject": 3,
+      "session": 1,
+      "paradigm": "MI",
+      "source_sha256": "ed9be7033fc8620647c545b0b09b5619a2074fa3ce9e1171570df847a74c7bea"
+    },
+    {
+      "subject": 3,
+      "session": 1,
+      "paradigm": "SSVEP",
+      "source_sha256": "ec1ac1134072281a8400c54c7fc6381796b164dc0dbcf2b768c08f0fb864f6a6"
+    },
+    {
+      "subject": 3,
+      "session": 2,
+      "paradigm": "ERP",
+      "source_sha256": "38c7c876d9d424a0f1fe4572125db9de3dedecd3d0c0278279686a6933084a2a"
+    },
+    {
+      "subject": 3,
+      "session": 2,
+      "paradigm": "MI",
+      "source_sha256": "46c12e798f4bca1443479f032bf54633cd60d4d286af9ec80f0e1bbd2c35295c"
+    },
+    {
+      "subject": 3,
+      "session": 2,
+      "paradigm": "SSVEP",
+      "source_sha256": "3429ba65b0729e274a579025a9b14fb5c7b60940c35d4ea2b9965999d68c7128"
+    },
+    {
+      "subject": 4,
+      "session": 1,
+      "paradigm": "ERP",
+      "source_sha256": "5d5398286841fb0a79009ace6cb9e8d12c19d4770536d150960c5548d465f6a2"
+    },
+    {
+      "subject": 4,
+      "session": 1,
+      "paradigm": "MI",
+      "source_sha256": "4a5f8b110fbf939ceb1f82a5e4e8099866c5c0132bd4387d043bad96c4a0c729"
+    },
+    {
+      "subject": 4,
+      "session": 1,
+      "paradigm": "SSVEP",
+      "source_sha256": "05178f1c0a906e25aa700e67d288a23555e339a59ffb43fa23c34e1147b560c4"
+    },
+    {
+      "subject": 4,
+      "session": 2,
+      "paradigm": "ERP",
+      "source_sha256": "a4db558b21b88410b06aa01191ca93468ad47034fef6489ef7ca411804549155"
+    },
+    {
+      "subject": 4,
+      "session": 2,
+      "paradigm": "MI",
+      "source_sha256": "e5723e389ccdec0dab9bac8e0b7d6baccd1fe81e21cb11ff29c8b0ad8c02b212"
+    },
+    {
+      "subject": 4,
+      "session": 2,
+      "paradigm": "SSVEP",
+      "source_sha256": "6795e6c83391561ce796acbb7a9efae8c0bbbf65416167736ff90076a7c2ebf4"
+    },
+    {
+      "subject": 5,
+      "session": 1,
+      "paradigm": "ERP",
+      "source_sha256": "42ebce88836da1bcd4ddb806a2432095d9681fa3ce20233188c6753036eabd47"
+    },
+    {
+      "subject": 5,
+      "session": 1,
+      "paradigm": "MI",
+      "source_sha256": "490456ce6a371c1e0f6cbfd0cecc614370d2e310c032deae12c3dec18abad46c"
+    },
+    {
+      "subject": 5,
+      "session": 1,
+      "paradigm": "SSVEP",
+      "source_sha256": "31ec2299f5796a9b08d9a3b7275daf17d680f174bfcf08082900c6ed2999c55d"
+    },
+    {
+      "subject": 5,
+      "session": 2,
+      "paradigm": "ERP",
+      "source_sha256": "e69d40acdd4c2a49197ca0950bc92dab571bf1dcad12d00f94621e8708a74f10"
+    },
+    {
+      "subject": 5,
+      "session": 2,
+      "paradigm": "MI",
+      "source_sha256": "6cbfa582246297cd3a8080110dfb607a2892e78455ddeb2949b03fda57ccba06"
+    },
+    {
+      "subject": 5,
+      "session": 2,
+      "paradigm": "SSVEP",
+      "source_sha256": "aae8dd854aba2a3ba7da37b61133222a52a601adea493b381ed0a9dacee1f18a"
+    },
+    {
+      "subject": 6,
+      "session": 1,
+      "paradigm": "ERP",
+      "source_sha256": "4fc814caa50366d23084d5d04d96cecfd56c5cca1cb2ad3d8be9659d2a9f7ddc"
+    },
+    {
+      "subject": 6,
+      "session": 1,
+      "paradigm": "MI",
+      "source_sha256": "3cdf0111925ac17214c8b46ad521974e260f82daadba15c19a5e090632f24389"
+    },
+    {
+      "subject": 6,
+      "session": 1,
+      "paradigm": "SSVEP",
+      "source_sha256": "0b112ac2dc70fba5fd2600eb98599c8dd1d8cceb8ed7ef5a7c669cacd02c33a7"
+    },
+    {
+      "subject": 6,
+      "session": 2,
+      "paradigm": "ERP",
+      "source_sha256": "5e04de50f9101ea825beab0c9aafb8b6d20e9e363273c9868fd9a05bcce5672b"
+    },
+    {
+      "subject": 6,
+      "session": 2,
+      "paradigm": "MI",
+      "source_sha256": "772f247ac4b7defc7558b0ef76fced4d8ea4ce87cd016a076682f38ea5ee985c"
+    },
+    {
+      "subject": 6,
+      "session": 2,
+      "paradigm": "SSVEP",
+      "source_sha256": "529dadaf36123194f473aef0f632815f973c454848d26346a1236afed3bf422f"
+    },
+    {
+      "subject": 7,
+      "session": 1,
+      "paradigm": "ERP",
+      "source_sha256": "686f54694eefd57d93b95e2e01957f2616b031755d286d7b89f9a549dabcf0f4"
+    },
+    {
+      "subject": 7,
+      "session": 1,
+      "paradigm": "MI",
+      "source_sha256": "3be16dd0c4f105d5672cb90cc8892f03d14e86f6636d7a1deea81d0c24ab030c"
+    },
+    {
+      "subject": 7,
+      "session": 1,
+      "paradigm": "SSVEP",
+      "source_sha256": "b185c8473e301f0cb31e81c5549dd63015ef27af048f064561c5239445b44731"
+    },
+    {
+      "subject": 7,
+      "session": 2,
+      "paradigm": "ERP",
+      "source_sha256": "eab2aaf6796ea687ccf1543bdd1b9758c412ae05bebfefefe1baa43caa5d4bd1"
+    },
+    {
+      "subject": 7,
+      "session": 2,
+      "paradigm": "MI",
+      "source_sha256": "607d26cba4ab36c2c9d47077fe3dc307b4910610ae3a0c0538c6855db47ce781"
+    },
+    {
+      "subject": 7,
+      "session": 2,
+      "paradigm": "SSVEP",
+      "source_sha256": "c236e47b19c997cb9555f4ff676e002bd126f0bc2fd7b4f27f0fac2cbe08e083"
+    },
+    {
+      "subject": 8,
+      "session": 1,
+      "paradigm": "ERP",
+      "source_sha256": "a5bf6e676f4f90ecc44976629e99c204dbfb764582495cf37b57f4afb9143430"
+    },
+    {
+      "subject": 8,
+      "session": 1,
+      "paradigm": "MI",
+      "source_sha256": "6d5d9e53bb241b9e8fafcbf9ac217014886238d9c42758ee7a409c7b3584afdf"
+    },
+    {
+      "subject": 8,
+      "session": 1,
+      "paradigm": "SSVEP",
+      "source_sha256": "80cc7310a0a6c72dbac90ca0bf5853f804f65f893f2c1186285f4bdb405a66ce"
+    },
+    {
+      "subject": 8,
+      "session": 2,
+      "paradigm": "ERP",
+      "source_sha256": "3002b7f190308ecd799786fb7faee0bdcfd2e432f712a1fb4ef80ef2a64ed963"
+    },
+    {
+      "subject": 8,
+      "session": 2,
+      "paradigm": "MI",
+      "source_sha256": "90086a0a3b0e5d0f209cb3933f5cf785c1a7e34012467ac02162a237e583bff4"
+    },
+    {
+      "subject": 8,
+      "session": 2,
+      "paradigm": "SSVEP",
+      "source_sha256": "e0f69cfd81393eefd3f021e1cd55c6d6cc79d0c8dc8e12b6ba61897db2193a4a"
+    },
+    {
+      "subject": 9,
+      "session": 1,
+      "paradigm": "ERP",
+      "source_sha256": "9963921a9996743ef5143d3a1555089d2d60a69fbb68ea980f5f11e1d6c1f471"
+    },
+    {
+      "subject": 9,
+      "session": 1,
+      "paradigm": "MI",
+      "source_sha256": "833e7070e5464757768dd304c9e9775f86c92ef4da68fe17c252c45971ec430f"
+    },
+    {
+      "subject": 9,
+      "session": 1,
+      "paradigm": "SSVEP",
+      "source_sha256": "e8a26165c7f74a3112c6b1da6edeb1299c09db4012ea560f50d13e1bfa745060"
+    },
+    {
+      "subject": 9,
+      "session": 2,
+      "paradigm": "ERP",
+      "source_sha256": "6a4b055f5c157d75cf1499fafde9c9310f2cec87774093f2402ed843e64a8acc"
+    },
+    {
+      "subject": 9,
+      "session": 2,
+      "paradigm": "MI",
+      "source_sha256": "be1ae7f4212255f5f6569733ce3f850a8d2512054626632fc599c650972e917d"
+    },
+    {
+      "subject": 9,
+      "session": 2,
+      "paradigm": "SSVEP",
+      "source_sha256": "9a2a91e499fb4bf522bfeb6e4ac3103a0ace3bdeeb961d6caad40371ca45684d"
+    },
+    {
+      "subject": 10,
+      "session": 1,
+      "paradigm": "ERP",
+      "source_sha256": "f771fa396553fd51aebe4ddce2aeac9bb90cc8a7bd2eba4040b63d18a96215b6"
+    },
+    {
+      "subject": 10,
+      "session": 1,
+      "paradigm": "MI",
+      "source_sha256": "076c76c0d8401fa320fc50744742a39ccab3b8a4dee7c954c7cc43d08f27c791"
+    },
+    {
+      "subject": 10,
+      "session": 1,
+      "paradigm": "SSVEP",
+      "source_sha256": "3cb29424d3855591bf42055f862036852a64c3dd7cdb37ffa7bf4913d03f81f3"
+    },
+    {
+      "subject": 10,
+      "session": 2,
+      "paradigm": "ERP",
+      "source_sha256": "1479e82842d9868b00afe9a8080a770a05db53872354fab5dde1d75a00d5c623"
+    },
+    {
+      "subject": 10,
+      "session": 2,
+      "paradigm": "MI",
+      "source_sha256": "f54a02a143ea69191c73907e7f8c820638b5eac2d834aef3c31550fcb221f7d2"
+    },
+    {
+      "subject": 10,
+      "session": 2,
+      "paradigm": "SSVEP",
+      "source_sha256": "44dc8f92ee3b25c84007803afca3d985d0fe8e8559b403b5fd1c325dc8279e61"
+    }
+  ],
+  "training_hash": "36457bce894b409b700834ba5f01616fefa0b51d577782a8f65ed21fe5274234",
+  "representation_specs": {
+    "reference": {
+      "channels": null,
+      "sfreq": null,
+      "bits": 32,
+      "precision": "float32",
+      "control_name": null,
+      "canonical_name": "reference",
+      "description": "Exact serialization of the loader's float32 reference"
+    },
+    "fp04_fs125": {
+      "channels": 4,
+      "sfreq": 125,
+      "bits": 32,
+      "precision": "float32",
+      "control_name": null,
+      "canonical_name": "fp04_fs125",
+      "description": "Float32 control: 4 electrodes at 125 Hz; no integer quantization"
+    },
+    "fp08_fs125": {
+      "channels": 8,
+      "sfreq": 125,
+      "bits": 32,
+      "precision": "float32",
+      "control_name": null,
+      "canonical_name": "fp08_fs125",
+      "description": "Float32 control: 8 electrodes at 125 Hz; no integer quantization"
+    },
+    "fp08_fs250": {
+      "channels": 8,
+      "sfreq": 250,
+      "bits": 32,
+      "precision": "float32",
+      "control_name": null,
+      "canonical_name": "fp08_fs250",
+      "description": "Float32 control: 8 electrodes at 250 Hz; no integer quantization"
+    },
+    "q04_fs125_b16": {
+      "channels": 4,
+      "sfreq": 125,
+      "bits": 16,
+      "precision": "int",
+      "control_name": "fp04_fs125",
+      "canonical_name": "q04_fs125_b16",
+      "description": "4 electrodes at 125 Hz with 16-bit scalar quantization"
+    },
+    "q08_fs125_b08": {
+      "channels": 8,
+      "sfreq": 125,
+      "bits": 8,
+      "precision": "int",
+      "control_name": "fp08_fs125",
+      "canonical_name": "q08_fs125_b08",
+      "description": "8 electrodes at 125 Hz with 8-bit scalar quantization"
+    },
+    "q08_fs125_b16": {
+      "channels": 8,
+      "sfreq": 125,
+      "bits": 16,
+      "precision": "int",
+      "control_name": "fp08_fs125",
+      "canonical_name": "q08_fs125_b16",
+      "description": "8 electrodes at 125 Hz with 16-bit scalar quantization"
+    },
+    "q08_fs250_b08": {
+      "channels": 8,
+      "sfreq": 250,
+      "bits": 8,
+      "precision": "int",
+      "control_name": "fp08_fs250",
+      "canonical_name": "q08_fs250_b08",
+      "description": "8 electrodes at 250 Hz with 8-bit scalar quantization"
+    }
+  },
+  "protocol_hash": "421a1cbe314b8946353a7ed8f27ffac519de1a6eb8975aafbd8dbe8bd5446880",
+  "status": "Local prospective freeze; not an externally registered preregistration.",
+  "cohort_provenance": "User explicitly requested confirmation on untouched participants; no confirmation EEG or labels were used to develop this package."
+}

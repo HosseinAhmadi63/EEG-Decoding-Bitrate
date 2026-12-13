@@ -1,0 +1,15 @@
+{
+  "scope": "Installer executed on macOS against a copy of all returned 90 completion records and prediction files; Windows errors simulated by focused tests.",
+  "returned_run_hash_preserved": "e621a49e593a5fa93de045963f920315bc2b6d1acaa645abd13c114d185bb1d6",
+  "completed_conditions_preserved": 90,
+  "result_file_count": 183,
+  "result_bytes_and_mtimes_unchanged": true,
+  "idempotent_second_application": true,
+  "actual_pipeline_completed_conditions_resumed": 90,
+  "original_helper_backed_up": true,
+  "incompatible_scientific_source_rejected": true,
+  "path_with_spaces_pass": true,
+  "focused_io_tests": 11,
+  "all_pass": true,
+  "full_automated_tests_passed": 213
+}

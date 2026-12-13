@@ -1,0 +1,34 @@
+OPENBMI PILOT - WINDOWS 10/11
+============================
+
+1. Extract this entire folder to a writable local drive.
+2. Install Windows x86-64 Python 3.12 (preferred) or 3.11, with the Python launcher.
+3. Double-click 01_SETUP_WINDOWS.bat.
+4. Double-click 02_CHECK_SOFTWARE.bat.
+   This runs tests and GENERATED signals only. It is not an EEG result.
+5. Edit data_dir in configs/quick_real.yaml and configs/pilot.yaml if needed.
+   Use the same data folder for both. Example: "D:/EEG/OpenBMI".
+6. Run 03_DOWNLOAD_QUICK_REAL.bat, then 04_RUN_QUICK_REAL.bat.
+   Inspect results/quick_real/diagnostic_report.html.
+7. Run 05_DOWNLOAD_PILOT.bat, then 06_RUN_PILOT.bat.
+8. Run 07_PACKAGE_RESULTS.bat.
+   Results archive: results/pilot/bring_back_results.zip.
+
+The real EEG files are NOT included. The main pilot downloads 60 original MAT
+files (10 people, 2 days, 3 paradigms). Plan for at least 100 GB free SSD space. Existing
+quick-run files are reused. The code reads OFFLINE labelled recordings only.
+
+CPU and RAM are used. The GPU is not needed for these classical baselines.
+Use the default two workers with at least 32 GB RAM; use one worker on a smaller PC.
+The three compressed representations each have 16,000 bit/s sample payload;
+the report also counts headers, checksums and padding.
+
+If interrupted, rerun the same command to resume. If memory is tight, run:
+  .venv\Scripts\python.exe -m openbmi_pilot run --config configs/pilot.yaml --jobs 1
+
+On a failed run, run 07_PACKAGE_RESULTS.bat anyway to collect available logs.
+For a QUICK-run failure, use:
+  .venv\Scripts\python.exe -m openbmi_pilot bundle --config configs/quick_real.yaml
+
+Read README.md for detailed methods, interpretation limits and troubleshooting.
+The compact results archive excludes raw EEG.

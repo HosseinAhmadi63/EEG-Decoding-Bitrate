@@ -1,0 +1,75 @@
+# Paths resolve against this stage-2 package. AUTO uses local_settings.json from step 01.
+name: openbmi_stage2_development
+prior_pilot_dir: AUTO
+prior_results_dir: AUTO
+data_dir: AUTO
+work_dir: results/experiment2
+shared_cache_dir: results/shared_cache
+reuse_prior_caches: true
+subjects:
+- 1
+- 2
+- 3
+- 4
+- 5
+- 6
+- 7
+- 8
+- 9
+- 10
+sessions:
+- 1
+- 2
+paradigms:
+- MI
+- SSVEP
+- ERP
+outer_cv: loso
+outer_test_subjects:
+- 1
+- 2
+- 3
+- 4
+- 5
+- 6
+- 7
+- 8
+- 9
+- 10
+event_index_base: matlab
+inner_splits: 3
+analysis_fs: 250
+seed: 20261103
+n_jobs: 2
+threads_per_worker: 2
+training_storage: auto
+progress_seconds: 30
+bootstrap_resamples: 5000
+keep_streams: false
+allow_synthetic: false
+calibration_arms:
+- logistic_oof
+- temperature_oof
+- prior_mix10
+- uncalibrated_softmax
+primary_calibration: logistic_oof
+configurations:
+- reference
+- fp04_fs125
+- fp04_fs250
+- fp08_fs125
+- fp08_fs250
+- fp16_fs125
+- fp16_fs250
+- q04_fs125_b08
+- q04_fs125_b16
+- q04_fs250_b08
+- q04_fs250_b16
+- q08_fs125_b08
+- q08_fs125_b16
+- q08_fs250_b08
+- q08_fs250_b16
+- q16_fs125_b08
+- q16_fs125_b16
+- q16_fs250_b08
+- q16_fs250_b16
